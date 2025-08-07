@@ -1,0 +1,5 @@
+#Tomcat publish data
+#Wed Jul 30 13:52:11 IST 2025
+org.eclipse.jst.jee.server\:/binary\:C\:\\Users\\pravi\\.m2\\repository\\org\\apache\\tomcat\\embed\\tomcat-embed-el\\10.1.42\\tomcat-embed-el-10.1.42.jar=WEB-INF/lib/tomcat-embed-el-10.1.42.jar
+org.eclipse.jst.jee.server\:/binary\:C\:\\Users\\pravi\\.m2\\repository\\org\\apache\\tomcat\\embed\\tomcat-embed-jasper\\10.1.42\\tomcat-embed-jasper-10.1.42.jar=WEB-INF/lib/tomcat-embed-jasper-10.1.42.jar
+org.eclipse.jst.jee.server\:/binary\:C\:\\Users\\pravi\\.m2\\repository\\org\\springframework\\spring-web\\6.2.8\\spring-web-6.2.8.jar=WEB-INF/lib/spring-web-6.2.8.jar
